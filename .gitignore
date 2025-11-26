@@ -1,0 +1,13 @@
+# Ignore Big Data Bowl 2026 weekly CSV input/output files
+train/input_2023_w*.csv
+train/output_2023_w*.csv
+
+# Ignore any similar large CSVs in root or subfolders
+input_2023_w*.csv
+output_2023_w*.csv
+
+# Optional: ignore all CSVs in train folder
+# train/*.csv
+
+.DS_Store
+supplementary_data.csv
