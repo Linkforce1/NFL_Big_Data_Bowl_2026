@@ -11,3 +11,5 @@ output_2023_w*.csv
 
 .DS_Store
 supplementary_data.csv
+
+notebooks/dcp_play_animation.mp4
