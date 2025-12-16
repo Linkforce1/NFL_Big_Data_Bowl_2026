@@ -3,6 +3,7 @@
 **Authors:**  
 Ajay Suresh, Vivek Prakash, Ting Ya Chang, Arihanth Jayavijayan
 
+
 This project introduces **Dynamic Coverage Probability (DCP)** — a frame-level, scheme-aware metric designed to quantify *how well a defensive back positions himself relative to a receiver and the anticipated catch point*, independent of catch outcomes.
 
 Rather than relying on noisy results like completions or interceptions, DCP evaluates **coverage process**: leverage, reaction, closing speed, and movement efficiency. The framework is then extended to produce **interpretable explanations, counterfactual insights, and data-driven cornerback rankings**.
