@@ -1,5 +1,8 @@
 # NFL Big Data Bowl 2026 - Dynamic Coverage Probability
 
+**Authors:**  
+Ajay Suresh, Vivek Prakash, Ting Ya Chang, Arihanth Jayavijayan
+
 This project introduces **Dynamic Coverage Probability (DCP)** — a frame-level, scheme-aware metric designed to quantify *how well a defensive back positions himself relative to a receiver and the anticipated catch point*, independent of catch outcomes.
 
 Rather than relying on noisy results like completions or interceptions, DCP evaluates **coverage process**: leverage, reaction, closing speed, and movement efficiency. The framework is then extended to produce **interpretable explanations, counterfactual insights, and data-driven cornerback rankings**.
@@ -33,15 +36,15 @@ This probability is driven by:
 
 The training target is **binary** and defined *3 frames in the future* (≈0.3 seconds):
 
-### Zone Coverage (Cover 0 / Cover 2)
+### Cover 0 / Cover 2
 A frame is labeled as a **coverage win (Y_frame = 1)** if:
 
 Where `P_target` is the predicted ball landing location.
 
-### Man Coverage (Cover 1)
+### Cover 1
 A frame is labeled as a win if the DB:
 - Maintains **inside leverage**, and
-- Is within **2 yards** of the receiver at t+3 frames
+- Is within **2.5 yards** of the receiver at t+3 frames
 
 This scheme-aware target teaches the model *what “good coverage” actually means* in different contexts.
 
@@ -142,4 +145,3 @@ Potential extensions include:
 
 ---
 
-## 🧾 Project Structure (High-Level)
